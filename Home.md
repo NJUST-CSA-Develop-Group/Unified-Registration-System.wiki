@@ -66,6 +66,7 @@ Welcome to the Unified-Registration-System wiki!
             tip: string,
             require: boolean,
             case?: string[],
+            range?: number[],
             subItem: object[]
         }
     ]
@@ -74,12 +75,13 @@ Welcome to the Unified-Registration-System wiki!
     得到的是一个对象数组，用于描述报名条目的格式
     - name: 此项的名称
     - type: 此项的类型，详见[type具体解释](type具体解释)
-    - defaultValue: 此项的默认值，此属性可选，可能不存在
+    - defaultValue: 此项的默认值，**此属性可选，可能不存在**
     - description: 此项的具体描述
     - tip: 此项的填写提示
     - require: 此项是否必填，为false时为可选
-    - case: 仅在type为部分选项型条目时有意义，为字符串数组，表示选项的值
-    - subItem: 仅在type为`'group'`时有意义，此时为一个条目数组，描述在此分组中的子选项的格式
+    - case: 仅在type为部分选项型条目时存在，为字符串数组，表示选项的值，**此属性可选，可能不存在**
+    - range: 仅在type为部分类型时才存在，表示取值范围，如果为空数组则为不存在取值范围，否则为`[min,max]`的形式，**此属性可选，可能不存在**
+    - subItem: 仅在type为`'group'`时存在，此时为一个条目数组，描述在此分组中的子选项的格式，**此属性可选，可能不存在**
 
 ### 提交报名信息
 
@@ -117,5 +119,5 @@ Welcome to the Unified-Registration-System wiki!
     ```
     解释:
     - success: 标识报名成功与否
-    - reason: 此属性仅在报名失败时存在，用于阐述报名失败的原因
+    - reason: 此属性仅在报名失败时存在，用于阐述报名失败的原因，**此属性可选，可能不存在**
     > 注意，并非所有错误都会有数据返回，网络错误与比较低级的错误(比如服务器炸了)，仍然会有HTTP错误的存在
