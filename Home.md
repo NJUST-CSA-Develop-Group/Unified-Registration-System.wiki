@@ -79,7 +79,7 @@ Welcome to the Unified-Registration-System wiki!
     - tip: 此项的填写提示
     - require: 此项是否必填，为false时为可选
     - case: 仅在type为部分选项型条目时有意义，为字符串数组，表示选项的值
-    - subItem: 仅在type为`''group'`时有意义，此时为一个条目数组，描述在此分组中的子选项的格式
+    - subItem: 仅在type为`'group'`时有意义，此时为一个条目数组，描述在此分组中的子选项的格式
 
 ### 提交报名信息
 
