@@ -16,7 +16,7 @@ Welcome to the Unified-Registration-System wiki!
 
 ## FAQ
 
-常见问题间如下页面: [FAQ](FAQ)
+常见问题见如下页面: [FAQ](FAQ)
 
 ## 可供使用的后端接口
 
@@ -65,7 +65,8 @@ Welcome to the Unified-Registration-System wiki!
             description: string,
             tip: string,
             require: boolean,
-            case?: string[]
+            case?: string[],
+            subItem: object[]
         }
     ]
     ```
@@ -78,6 +79,7 @@ Welcome to the Unified-Registration-System wiki!
     - tip: 此项的填写提示
     - require: 此项是否必填，为false时为可选
     - case: 仅在type为部分选项型条目时有意义，为字符串数组，表示选项的值
+    - subItem: 仅在type为`''group'`时有意义，此时为一个条目数组，描述在此分组中的子选项的格式
 
 ### 提交报名信息
 
