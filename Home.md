@@ -79,7 +79,7 @@ Welcome to the Unified-Registration-System wiki!
             require: boolean,
             case?: string[],
             range?: number[],
-            subItem: object[]
+            subItem?: object[]
         }
     ]
     ```
