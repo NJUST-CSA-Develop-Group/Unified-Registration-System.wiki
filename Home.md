@@ -2,6 +2,8 @@
 
 Welcome to the Unified-Registration-System wiki!
 
+该文档会随项目推进更新，请注意及时查阅。若提交代码不符合有关要求而导致使用问题，你的代码可能不会被接收。
+
 ## 关于开发与提交
 
 1. 开发前应当从此项目`fork`到你的github账户上，并在fork的项目上机型开发
