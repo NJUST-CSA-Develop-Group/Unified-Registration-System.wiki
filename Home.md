@@ -40,13 +40,15 @@ Welcome to the Unified-Registration-System wiki!
 - 数据类型: JSON，采用UTF-8编码(默认)
 - 数据格式:
     ```typescript
-    {
-        id: string,
-        name: string,
-        publisher: string,
-        startTime?: string,
-        endTime?: string
-    }
+    [
+        {
+            id: string,
+            name: string,
+            publisher: string,
+            startTime?: string,
+            endTime?: string
+        }
+    ]
     ```
     解释:
     - id: 活动的id，用于后面的接口
