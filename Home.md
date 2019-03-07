@@ -14,6 +14,10 @@ Welcome to the Unified-Registration-System wiki!
 - [Github Desktop](https://desktop.github.com/)
 - [git](https://www.git-scm.com/download/)
 
+## 需求说明
+
+详细需求请移步：[需求说明](需求说明)
+
 ## FAQ
 
 常见问题见如下页面: [FAQ](FAQ)
