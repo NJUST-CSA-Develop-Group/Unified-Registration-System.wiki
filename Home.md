@@ -106,17 +106,20 @@ Welcome to the Unified-Registration-System wiki!
 - body(或者说具体数据，对应wx.request的data):
     ```typescript
     {
-        [name: string]: string
+        [name: string]: string|object
     }
     ```
     解释:
     这里表示每一项的属性名为`name`的值，属性的类型为字符串，`name`的值与表单格式的`name`的值相同
     示例:
-    假设表单要求一个用户名(`'username'`)，一个密码(`'password'`)，则可提交如下数据:
+    假设表单要求一个用户名(`'username'`)，一个密码(`'password'`)，以及包含政治面貌(`'politics'`)的其他数据('otherInfo')，则可提交如下数据:
     ```JSON
     {
         "username": "张三",
-        "password": "123456"
+        "password": "123456",
+        "otherInfo": {
+            "politics": "群众"
+        }
     }
     ```
 
