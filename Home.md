@@ -40,7 +40,7 @@ Welcome to the Unified-Registration-System wiki!
 ### UI框架
 
 很多时候我们对项目的最主要需求是实现核心功能，就我们的项目而言，最要紧的事情是实现从给出的数据接口当中读取有关报名的数据，按照数据结构展示给用户，然后收集用户的输入，再按照规定的数据结构调用给出的接口返回给后端（接口说明见[可供使用的后端接口](#可供使用的后端接口)）。这样，我们可能没有足够的精力或者技术来制作一个精美的界面。而很多喜欢研究制作界面的人或者专门部门会将已经制作好的界面开源，供大家使用。这里给出一个UI框架集合，一般来说这样的开源项目有两种使用方式：
-  1. 开源UI项目已经封装成框架。参考[自定义组件](https://developers.weixin.qq.com/miniprogram/dev/framework/custom-component/)。需要将有关组件下载放置到项目目录中，再在页面json文件中引用。
+  1. 开源UI项目已经封装成组件。参考[自定义组件](https://developers.weixin.qq.com/miniprogram/dev/framework/custom-component/)。需要将有关组件下载放置到项目目录中，再在页面json文件中引用。
   2. 开源UI项目没有封装。作者一般会给出一个实例写法，比如编写一个小程序来展示有关组件的效果。参考[ColorUI](https://github.com/weilanwl/ColorUI)。需要引用相关wxss，利用伪类来调用。
 - [小程序UI框架集合](https://blog.csdn.net/qq_38822390/article/details/80893551)
 
