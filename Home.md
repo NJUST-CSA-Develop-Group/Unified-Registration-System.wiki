@@ -8,7 +8,7 @@ Welcome to the Unified-Registration-System wiki!
 
 ## 关于开发与提交
 
-1. 开发前应当从此项目`fork`到你的github账户上，并在fork的项目上机型开发
+1. 开发前应当从此项目`fork`到你的github账户上，并在fork的项目上进行开发
 2. 推荐由队长fork并给队员直接修改项目的权限
 3. 开发完成后，发一个PR(push request)到科协官方的项目上，我们经选择一组的代码作为项目的最终实现
 
