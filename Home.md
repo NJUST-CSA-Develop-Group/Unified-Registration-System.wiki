@@ -22,6 +22,9 @@ Welcome to the Unified-Registration-System wiki!
 
 详细需求请移步：[需求说明](需求说明)
 
+交互逻辑图:
+![](http://assets.processon.com/chart_image/5c80ef75e4b09a16b999e153.png)
+
 ## FAQ
 
 如果你在开发过程中遇到任何问题，欢迎在群内提出，或者私聊群内的管理员/群主。我们会不定期整理大家遇到的问题展示在“FAQ”页面。
