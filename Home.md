@@ -23,7 +23,7 @@ Welcome to the Unified-Registration-System wiki!
 ### 小程序
 
 有关微信小程序的教程首推官方文档，文档详实说明了有关框架、组件和API的使用，并提供示例代码。点击示例代码上方的“在开发者工具中预览效果”，微信开发者工具将以代码片段形式打开示例代码，可以对示例代码进行编辑并编译运行查看效果。微信还制作有小程序视频教程，单集视频在10分钟左右，适合快速学习上手微信小程序。在简单学习过后，如果你已经了解微信小程序的基本逻辑，建议你在实际编码中进一步提高。如果你在编码中碰到一个需要实现的功能但是不太清楚应该如何编写代码，可以先百度一下，或者在官方文档中搜索。
-- [微信小程序文档](https://developers.weixin.qq.com/miniprogram/dev/)
+- [微信小程序文档](https://developers.weixin.qq.com/miniprogram/dev/framework/)
 - [微信小程序视频教程](http://v.qq.com/detail/6/65ldm4gfhy64im0.html)
 
 ### JS
